@@ -44,7 +44,7 @@ Model Evaluation: The model was evaluated on a test set using the R-squared metr
 
 The model performed exceptionally well in predicting the selling price of used cars.
 
-R-squared Score: The model achieved an R-squared value of 0.97 on the test data, indicating that it can explain 97% of the variance in car prices.
+R-squared Score: The model achieved an R-squared value of 0.95 on the test data, indicating that it can explain 95% of the variance in car prices.
 
 Feature Importance: The analysis revealed that Present_Price and Car_Age are the most significant factors in determining a car's resale value.
 
